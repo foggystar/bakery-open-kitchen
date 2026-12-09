@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=south,kind=cake": {
+      "model": "bakeries:block/mould_two"
+    },
+    "facing=west,kind=cake": {
+      "model": "bakeries:block/mould_two",
+      "y": 90
+    },
+    "facing=north,kind=cake": {
+      "model": "bakeries:block/mould_two",
+      "y": 180
+    },
+    "facing=east,kind=cake": {
+      "model": "bakeries:block/mould_two",
+      "y": 270
+    },
+    "facing=south,kind=toast": {
+      "model": "bakeries:block/mould"
+    },
+    "facing=west,kind=toast": {
+      "model": "bakeries:block/mould",
+      "y": 90
+    },
+    "facing=north,kind=toast": {
+      "model": "bakeries:block/mould",
+      "y": 180
+    },
+    "facing=east,kind=toast": {
+      "model": "bakeries:block/mould",
+      "y": 270
+    }
+  }
+}

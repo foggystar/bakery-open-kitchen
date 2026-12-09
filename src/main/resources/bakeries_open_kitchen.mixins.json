@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.bakeriesopenkitchen.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BakeriesEventsMixin", "BlenderBlockEntityMixin", "CupboardBlockEntityMixin", "CupboardBlockMixin", "DoughCraftingTableBlockEntityMixin", "DoughCraftingTableBlockMixin", "FermentationBoxBlockEntityMixin", "OvenBlockEntityMixin", "ToasterBlockMixin"],
+  "client": ["BlenderModelMixin", "BlenderRendererMixin", "FermentationBoxModelMixin", "FermentationBoxRenderMixin", "OvenRenderMixin"],
+  "injectors": {"defaultRequire": 1}
+}

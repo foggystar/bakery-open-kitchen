@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "bakeries_open_kitchen:block/cake_layers"
+    },
+    "facing=west": {
+      "model": "bakeries_open_kitchen:block/cake_layers"
+    },
+    "facing=north": {
+      "model": "bakeries_open_kitchen:block/cake_layers"
+    },
+    "facing=east": {
+      "model": "bakeries_open_kitchen:block/cake_layers"
+    }
+  }
+}

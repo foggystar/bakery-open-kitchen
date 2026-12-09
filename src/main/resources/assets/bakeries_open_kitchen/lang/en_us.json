@@ -1,0 +1,19 @@
+{
+  "block.bakeries_open_kitchen.cake_layers": "Cake Base Slices",
+  "block.bakeries_open_kitchen.filling_mould": "Mould Being Filled",
+  "jei.bakeries_open_kitchen.worktop": "Cupboard top: layer a cake",
+  "jei.bakeries_open_kitchen.mould": "Cupboard top: fill a mould",
+  "bakeries_open_kitchen.fermentation.temperature": "Today %s°C",
+  "bakeries_open_kitchen.fermentation.time": "Proofing time %s",
+  "bakeries_open_kitchen.fermentation.suggested": "Suggested today %s–%s",
+  "bakeries_open_kitchen.fermentation.no_suggestion": "No perfect proofing today",
+  "jei.bakeries_open_kitchen.paper_cake": "Baking paper: custom cake",
+  "jei.bakeries_open_kitchen.paper_cake.paper": "Place the baking paper first",
+  "jei.bakeries_open_kitchen.paper_cake.base": "Cake base: required, goes first; use it on the paper",
+  "jei.bakeries_open_kitchen.paper_cake.filling": "Filling: optional, one at most",
+  "jei.bakeries_open_kitchen.paper_cake.cream": "Cream: optional, one at most",
+  "jei.bakeries_open_kitchen.paper_cake.topping": "Topping: optional, one at most",
+  "jei.bakeries_open_kitchen.paper_cake.order": "Filling, cream and topping go on in any order",
+  "jei.bakeries_open_kitchen.paper_cake.extras": "Add a candle and light it with flint and steel; name it with a name tag",
+  "jei.bakeries_open_kitchen.paper_cake.eat": "Break it to pick it up and eat it from your hand in 4 bites, even when full"
+}

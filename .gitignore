@@ -22,3 +22,44 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# --- 明厨：构建、运行和编辑器留下的文件（AeroModpack 的 dev/export_open_kitchen.py 管这一段，每次导出换成最新的；自己的规则写在这一段上面）---
+# Gradle 的输出和缓存，任何一层的都算
+.gradle/
+.kotlin/
+build/
+# 只在根目录：IDE 的输出、运行目录（run、run-client 之类）、日志
+/out/
+/bin/
+/run*/
+/logs/
+*.log.*
+# IntelliJ、Eclipse、VS Code、Visual Studio、Fleet
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+.vs/
+.fleet/
+# 临时文件和备份
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+# 系统
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+.DS_Store
+._*
+# Python 缓存
+__pycache__/
+*.py[cod]
+# Gradle 的包装器要进仓库（上面的模板忽略了所有 jar）
+!gradle/wrapper/gradle-wrapper.jar
+# --- 明厨这一段到这里 ---

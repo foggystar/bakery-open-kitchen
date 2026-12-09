@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+# Code: BSD-3-Clause. Four textures are made from Bakeries' and keep its assets' licence (META-INF/LICENSE_bakeries_open_kitchen.txt).
+license="BSD-3-Clause + CC BY-NC-SA 4.0"
+
+[[mixins]]
+config="bakeries_open_kitchen.mixins.json"
+
+[[mods]]
+modId="bakeries_open_kitchen"
+version="${mod_version}"
+displayName="烘焙坊：明厨 Bakeries: Open Kitchen"
+authors="foggystar"
+description='''
+烘焙坊（Bakeries）的附属模组：烤箱、发酵箱、搅拌机、面团制作台不再打开界面，东西直接放进去、拿出来，状态看食物本身的样子。
+An addon for Bakeries: its oven, fermentation box, blender and dough crafting table no longer open a screen. Things are put in and taken out by hand, and the food itself shows how far along it is.
+'''
+
+[[dependencies.bakeries_open_kitchen]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.219,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bakeries_open_kitchen]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+# Mixins into Bakeries' block entities, renderers and event class, checked against 1.21.1-NeoForge-1.0.7 (the jar says 1.0.4
+# in its own metadata, so no upper bound can be written here; the pack pins the file).
+[[dependencies.bakeries_open_kitchen]]
+modId="bakeries"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Optional: with Create the four machines take packages and give to mechanical arms (compat/CreateCompat), checked
+# against Create 6.0.10.
+[[dependencies.bakeries_open_kitchen]]
+modId="create"
+type="optional"
+versionRange="[6.0.0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Optional: with JEI the worktop's uses have pages of their own (compat/JeiCompat), checked against JEI 19.76.
+[[dependencies.bakeries_open_kitchen]]
+modId="jei"
+type="optional"
+versionRange="[19,)"
+ordering="NONE"
+side="CLIENT"

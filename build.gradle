@@ -1,0 +1,96 @@
+// 烘焙坊：明厨（bakeries_open_kitchen）单独构建用的脚本。
+// 这个模组只依赖烘焙坊（Bakeries）；机械动力和 JEI 是可选联动，编译时要它们的类，运行时可以不带。
+//
+//   gradlew build                 出 jar：build/libs/
+//   gradlew runClient             开发客户端：只有 NeoForge、烘焙坊和明厨
+//   gradlew runServer             专用服务器（同上）
+//   gradlew runGameTestServer     跑 GameTest（没装机械动力的那一套）
+//   加 -Pwith_create=true 带上机械动力（GameTest 多跑联动那一类），加 -Pwith_jei=true 带上 JEI
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+
+version = mod_version
+group = 'com.bakeriesopenkitchen'
+
+base {
+    archivesName = 'bakeries_open_kitchen'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def withCreate = providers.gradleProperty('with_create').getOrElse('false') == 'true'
+def withJei = providers.gradleProperty('with_jei').getOrElse('false') == 'true'
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            gameDirectory = file('run/client')
+        }
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file('run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'bakeries_open_kitchen'
+        }
+    }
+
+    mods {
+        bakeries_open_kitchen {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    // 烘焙坊、JEI：Modrinth 上的发布文件（版本写的是 Modrinth 的版本 ID，见 gradle.properties）
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+    maven { url = 'https://maven.createmod.net' }          // Create, Ponder, Flywheel
+    maven { url = 'https://maven.ithundxr.dev/snapshots' } // Registrate
+    mavenCentral()
+}
+
+dependencies {
+    // 编译：三个模组的类。机械动力的类只许出现在 compat/CreateCompat 和 CreateCompatGameTests 里，JEI 的只许出现在 compat/JeiCompat 里。
+    compileOnly "maven.modrinth:bakeries-renyigesai:${bakeries_version}"
+    compileOnly("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    compileOnly "maven.modrinth:jei:${jei_version}"
+
+    // 运行：烘焙坊总是带着，另外两个看开关
+    runtimeOnly "maven.modrinth:bakeries-renyigesai:${bakeries_version}"
+    if (withCreate) {
+        runtimeOnly("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+        runtimeOnly "net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}"
+        runtimeOnly "dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}"
+        runtimeOnly "com.tterrag.registrate:Registrate:${registrate_version}"
+    }
+    if (withJei) {
+        runtimeOnly "maven.modrinth:jei:${jei_version}"
+        runtimeOnly "maven.modrinth:mezzconfig:${mezzconfig_version}"
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+    def props = [mod_version: project.version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand props
+    }
+}

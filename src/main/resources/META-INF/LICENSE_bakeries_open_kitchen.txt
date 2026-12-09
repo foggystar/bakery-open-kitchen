@@ -1,0 +1,65 @@
+Bakeries: Open Kitchen (bakeries_open_kitchen)
+==============================================
+
+This mod has two parts under two licences.
+
+1. Code
+-------
+
+Everything except the textures listed in part 2 is under the BSD 3-Clause License:
+
+Copyright (c) 2026, foggystar
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+2. Textures made from Bakeries' textures
+----------------------------------------
+
+The four textures below are made from textures of Bakeries
+(https://modrinth.com/mod/bakeries-renyigesai, by Renyigesai, 1-weibai-1,
+NeptuneTADASHI and zhifan), whose assets are under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence
+(CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/).
+They are under the same licence.
+
+assets/bakeries_open_kitchen/textures/entity/blender.png
+    Upper half: Bakeries' blender texture, unchanged. Lower half: the five
+    parts of its bowl, enlarged (edges copied, the middle stretched).
+
+assets/bakeries_open_kitchen/textures/block/fermentation_gauge.png
+    Bakeries' temperature gauge from its fermentation box screen, redrawn
+    smaller in the colours of that gauge and of its fermentation box texture.
+
+assets/bakeries_open_kitchen/textures/block/fermentation_controls.png
+    The pattern of the knob on Bakeries' fermentation box texture, recoloured;
+    the two colours of the lamp are taken from its oven textures.
+
+assets/bakeries_open_kitchen/textures/block/cake_slice_cut.png
+    Drawn after Bakeries' cake base slice item icon, in its colours.
+
+All other textures the mod shows in the game are Bakeries' own, read from
+Bakeries at run time and not included here.

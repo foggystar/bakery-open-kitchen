@@ -1,0 +1,19 @@
+{
+  "block.bakeries_open_kitchen.cake_layers": "蛋糕胚切片",
+  "block.bakeries_open_kitchen.filling_mould": "装料中的模具",
+  "jei.bakeries_open_kitchen.worktop": "厨台：叠蛋糕",
+  "jei.bakeries_open_kitchen.mould": "厨台：模具装料",
+  "bakeries_open_kitchen.fermentation.temperature": "今日气温 %s°C",
+  "bakeries_open_kitchen.fermentation.time": "发酵时间 %s",
+  "bakeries_open_kitchen.fermentation.suggested": "今日建议发酵时间 %s–%s",
+  "bakeries_open_kitchen.fermentation.no_suggestion": "今天调不出完美发酵",
+  "jei.bakeries_open_kitchen.paper_cake": "油纸：自定义蛋糕",
+  "jei.bakeries_open_kitchen.paper_cake.paper": "先把油纸放在地上",
+  "jei.bakeries_open_kitchen.paper_cake.base": "蛋糕胚：必放，第一样，拿着它右键油纸",
+  "jei.bakeries_open_kitchen.paper_cake.filling": "夹心：可以不放，放就放一种",
+  "jei.bakeries_open_kitchen.paper_cake.cream": "奶油：可以不放，放就放一种",
+  "jei.bakeries_open_kitchen.paper_cake.topping": "顶饰：可以不放，放就放一种",
+  "jei.bakeries_open_kitchen.paper_cake.order": "夹心、奶油、顶饰先放哪样都行",
+  "jei.bakeries_open_kitchen.paper_cake.extras": "还能插一根蜡烛，用打火石点；用命名牌起名",
+  "jei.bakeries_open_kitchen.paper_cake.eat": "敲下来拿在手上吃，一个分 4 口，饱了也能吃"
+}
